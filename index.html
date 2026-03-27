@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="nl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        #grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            grid-template-rows: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+        }
+
+        .grid {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border: 1px solid black;
+            text-align: center;
+        }
+
+        @media (min-width: 1000px) {
+            #grid {
+                grid-template-columns: 1fr 1fr 1fr 1fr;
+                grid-template-rows: 200px 200px;
+            }
+        }   
+    </style>
+</head>
+
+<body>
+
+    <article id="grid">
+        <article class="grid">Friet <br> €3.00</article>
+        <article class="grid">Big Mac <br> €5.25</article>
+        <article class="grid">McChicken <br> €4.50</article>
+        <article class="grid">Quarter Pounder <br> €5.50</article>
+        <article class="grid">McNuggets 6st <br> €4.00</article>
+        <article class="grid">Filet O Fish <br> €4.75</article>
+        <article class="grid">McFlurry <br> €3.50</article>
+        <article class="grid">Milkshake <br> €3.00</article>
+    </article>
+
+</body>
+
+</html>
